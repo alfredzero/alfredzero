@@ -4,7 +4,7 @@
 **@alfredzero**  
 building ai systems that touch **software**, **hardware**, and **people**.
 
-AI CLI TOOL : https://github.com/alfredzero/ai-cli.git
+Muse Code "context-tui" https://github.com/alfredzero/context-tui.git
 
 </div>
 
